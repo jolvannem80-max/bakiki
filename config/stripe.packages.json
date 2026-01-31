@@ -1,0 +1,62 @@
+[
+  {
+    "credits": 100,
+    "currency": "huf",
+    "priceId": "price_1SlsEBEAcUmosVgk7FDZPejh"
+  },
+  {
+    "credits": 200,
+    "currency": "huf",
+    "priceId": "price_1SlsM4EAcUmosVgktdb14FOA"
+  },
+  {
+    "credits": 400,
+    "currency": "huf",
+    "priceId": "price_1SlsSjEAcUmosVgkUXLg6F2f"
+  },
+  {
+    "credits": 600,
+    "currency": "huf",
+    "priceId": "price_1SlsVOEAcUmosVgk9rYPohCW"
+  },
+  {
+    "credits": 1000,
+    "currency": "huf",
+    "priceId": "price_1SlsX6EAcUmosVgkZBVOsck7"
+  },
+  {
+    "credits": 1500,
+    "currency": "huf",
+    "priceId": "price_1SlsZ5EAcUmosVgkLsqfGPPc"
+  },
+  {
+    "credits": 30,
+    "currency": "usd",
+    "priceId": "price_1SvlLOEAcUmosVgk2Z8tA1oI"
+  },
+  {
+    "credits": 100,
+    "currency": "usd",
+    "priceId": "price_1SvlNWEAcUmosVgknXYylcQz"
+  },
+  {
+    "credits": 250,
+    "currency": "usd",
+    "priceId": "price_1SvlOcEAcUmosVgkibq4BGgg"
+  },
+  {
+    "credits": 600,
+    "currency": "usd",
+    "priceId": "price_1SvlPgEAcUmosVgkkTFWUc91"
+  },
+  {
+    "credits": 1500,
+    "currency": "usd",
+    "priceId": "price_1SvlQxEAcUmosVgknRF6ihnx"
+  },
+  {
+    "credits": 2000,
+    "currency": "usd",
+    "priceId": "price_1SvlSbEAcUmosVgkMVSeItiK"
+  }
+]
